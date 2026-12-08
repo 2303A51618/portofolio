@@ -162,7 +162,7 @@ const Skills = () => {
               Always learning, always growing
             </p>
             <div className="flex flex-wrap justify-center gap-3">
-              {['AI/ML', 'Web3', 'Cloud Computing', 'Microservices'].map((tech, index) => (
+              {[ 'Web3', 'Cloud Computing', 'Microservices'].map((tech, index) => (
                 <motion.span
                   key={tech}
                   initial={{ opacity: 0, scale: 0 }}
