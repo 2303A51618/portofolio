@@ -14,16 +14,6 @@ const Projects = () => {
       color: 'from-cyan-400 to-blue-500',
     },
     {
-      title: 'Farm Friend – Smart Farming Platform',
-      description:
-        'AI-powered agricultural platform that helps farmers with crop monitoring, weather predictions, and yield optimization. Features real-time analytics and IoT integration.',
-      image: 'https://images.pexels.com/photos/2132250/pexels-photo-2132250.jpeg?auto=compress&cs=tinysrgb&w=800',
-      tags: ['React', 'Express', 'MongoDB'],
-      liveUrl: 'https://farmfriend-s.netlify.app/',
-      githubUrl: '#',
-      color: 'from-green-400 to-emerald-500',
-    },
-    {
   title: 'Zombie Survival Game – FPS',
   description:
     'A Unity-based First Person Shooter game with a zombie survival theme. Built using Unity terrain, featuring raycasting for shooting mechanics and core FPS gameplay. Includes item pickups, AI-driven zombies with navigation and precise pathfinding to chase the player.',
